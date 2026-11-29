@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Muvixo (@TernuxPJ)</h1>
 
 <p align="center">
-  Full-Stack, Systems &amp; Edge Developer — building fast, offline-first software with <strong>Python</strong>, <strong>Flutter</strong>, <strong>Go</strong>, <strong>Rust</strong>, and <strong>TypeScript</strong>.
+  Full-Stack, Systems &amp; Edge Developer — building fast, offline-first software with <strong>Python</strong>, <strong>Flutter</strong>, <strong>Go</strong>, <strong>Rust</strong>, <strong>TypeScript</strong>, and <strong>More...</strong>.
 </p>
 
 <p align="center">
