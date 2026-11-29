@@ -25,7 +25,7 @@
 | **[Oryvex Discord Launcher](https://github.com/TernuxPJ/oryvex-discord-fake-game-launcher)** | Native Flutter Windows utility for custom Discord Rich Presence |
 | **[MX-UI](https://github.com/TernuxPJ/MXUI)** | Modern FastAPI &amp; Xray Core multi-protocol proxy management panel |
 | **[Unicollect](https://github.com/TernuxPJ/Unicollect)** | Unified minimalist Persian &amp; English conversational web interface ([Live](https://ternuxpj.github.io/Unicollect/)) |
-| **[Math Teacher Chalkboard](https://github.com/TernuxPJ/math-teacher-chalkboard)** | Interactive Persian classroom chalkboard tribute ([Live](https://ternuxpj.github.io/math-teacher-chalkboard/)) |
+
 
 ## Connect
 
