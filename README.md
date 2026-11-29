@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Muvixo Banner" width="760" />
+  <img src="assets/logo.svg" alt="Muvixo Logo" width="128" />
 </p>
 
 <h1 align="center">Hi, I'm Muvixo (@TernuxPJ)</h1>
@@ -21,7 +21,7 @@
 | **[Rubixo](https://github.com/TernuxPJ/Rubixo)** | Complete async &amp; sync Python SDK for Rubika, Bot API v3, Rubino &amp; Voice Chat ([Docs](https://ternuxpj.github.io/Rubixo/)) |
 | **[OryvexCRX](https://github.com/TernuxPJ/OryvexCRX)** | Browser extension source code inspector &amp; CRX/ZIP downloader ([Live](https://ternuxpj.github.io/OryvexCRX/)) |
 | **[OryvexFlow](https://github.com/TernuxPJ/OryvexFlow)** | Lightweight Manifest V3 browser extension for local Google Flow access ([Live](https://ternuxpj.github.io/OryvexFlow/)) |
-| **[OryvexAdBlocker](https://github.com/TernuxPJ/OryvexAdBlocker)** | Lightweight browser extension &amp; offline desktop ad filter in VexoStream v25 UI |
+| **[OryvexAdBlocker](https://github.com/TernuxPJ/OryvexAdBlocker)** | Lightweight Manifest V3 browser extension ad &amp; tracker blocker in VexoStream v25 UI |
 | **[Oryvex Discord Launcher](https://github.com/TernuxPJ/oryvex-discord-fake-game-launcher)** | Native Flutter Windows utility for custom Discord Rich Presence |
 | **[MX-UI](https://github.com/TernuxPJ/MXUI)** | Modern FastAPI &amp; Xray Core multi-protocol proxy management panel |
 | **[Unicollect](https://github.com/TernuxPJ/Unicollect)** | Unified minimalist Persian &amp; English conversational web interface ([Live](https://ternuxpj.github.io/Unicollect/)) |
